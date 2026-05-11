@@ -1,0 +1,1 @@
+# Budmartwardogora.pl
